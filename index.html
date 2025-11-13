@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/Libreria.css">
+    <link rel="shortcut icon" href="img/Captura_de_pantalla_2025-10-29_103429-removebg-preview (1).png" type="image/x-icon">
+    <title>EL RINCON DEL SABER</title>
+</head>
+<body>
+    <header>
+       <div id="log"></div>
+
+      <div class="menu-toggle" id="menu-toggle">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+
+
+       <div id="opciones">
+        <input type="button" value="libros" class="Men">
+        <input type="button" value="audio" class="Men">
+        <input type="button" value="arte" class="Men">
+       </div>
+
+       <div id="login">
+        <input type="button" value="Menu" id="Menu">
+        <input type="text" placeholder="   Buscar..." id="buscador">
+       </div>
+    </header>
+    
+    <main>
+        <article id="no"></article>
+
+     <nav>
+       <ul>
+        <li><a href="http://127.0.0.1:5500/liberia2.html">Autores</a></li>
+        <li><a href="http://127.0.0.1:5500/liberia3.html">Periodico</a></li>
+        <li><a href="#">Dicionario</a></li>
+        <li><a href="#">Cuentos</a></li>
+        <li><a href="#">Articulos</a></li>
+        <li><a href="#">Noticias</a></li>
+       </ul> 
+    </nav>
+
+    <article id="uno">
+       <div class="catalogo1"></div>
+       <div class="catalogo2"></div>
+       <div class="catalogo"></div>
+    </article>
+
+   <article id="dos">
+      <div class="cus"><img src="img/libro.png" alt="Libro 1"></div>
+      <div class="cus"><img src="img/libro2.jpeg" alt="Libro 2"></div>
+      <div class="cus"><img src="img/descarga (8).jpeg" alt="Libro 3"></div>
+      <div class="cus"><img src="img/pedro.avif" alt="Libro 4"></div>
+      <div class="cus"><img src="img/libro5.webp" alt="Libro 5"></div>
+      <div class="cus"><img src="img/libro8.webp" alt="Libro 6"></div>
+      <div class="cus"><img src="img/libro6.jpg" alt="Libro 7"></div>
+      <div class="cus"><img src="img/libro3.jpeg" alt="Libro 8"></div>
+      <div class="cus"><img src="img/libro9.jpeg" alt="Libro 9"></div>
+   </article>
+
+    <article id="tres">
+        <div id="lk"><h1 id="bi">Mi biblioteca</h1></div>
+        <div class="card"><i class="fas fa-user"></i><h3>INICIAR <br> SESIÓN</h3></div>
+        <div class="card"><i class="fas fa-star"></i><h3>MIS <br> FAVORITOS</h3></div>
+        <div class="card"><i class="fas fa-clock"></i><h3>MI <br> HISTORIAL</h3></div>
+        <div class="card"><i class="fas fa-comment-dots"></i><h3>MIS <br> NOTAS</h3></div>
+        <div class="card"><i class="fas fa-question-circle"></i><h3>PREGUNTAS <br> FRECUENTES</h3></div>
+    </article>
+   
+    <article id="cuatro">
+        <div id="texto">
+        <h2>EL RICOCITO DEL SABER: es una plataforma literaria para lectores y autores</h2>
+        <ul>
+            <li>Puedes leer libros mientras se están creando o ya terminados.</li>
+            <li>Comenta directamente con los autores y comparte tus ideas.</li>
+            <li>Descubre nuevas historias todos los días.</li>
+        </ul>
+        <a href="#" id="boton">Registrarse / Ingresar</a>
+    </div>
+
+    <div id="imagen">
+        <img src="img/leector.png" alt="Lectores disfrutando de libros">
+    </div>
+    </article>
+    
+    <footer>
+        <div id="log"></div>
+
+        <article class="gh">
+          <h3>Libros</h3>
+          <ul>
+            <li><a href="#">Novedades</a></li>
+            <li><a href="#">Educativos</a></li>
+            <li><a href="#">Infantiles</a></li>
+            <li><a href="#">Ciencia y Tecnología</a></li>
+          </ul>
+        </article>
+
+        <article class="gh">
+          <h3>Sobre Nosotros</h3>
+          <ul>
+            <li><a href="#">Quiénes somos</a></li>
+            <li><a href="#">Misión y Visión</a></li>
+            <li><a href="#">Eventos Literarios</a></li>
+            <li><a href="#">Contáctanos</a></li>
+          </ul>
+        </article>
+
+        <article class="gh">
+          <h3>Servicios</h3>
+          <ul>
+            <li><a href="#">Pedidos Personalizados</a></li>
+            <li><a href="#">Club de Lectura</a></li>
+            <li><a href="#">Promociones</a></li>
+            <li><a href="#">Tienda Virtual</a></li>
+          </ul>
+        </article>
+
+        <div class="copy">
+          © 2025 Librería El Rinconcito del Saber — Todos los derechos reservados.    <br>                               jose yadiel
+        </div>
+    </footer>
+    </main>
+
+    <script>
+  let toggle = document.getElementById('menu-toggle');
+  let opciones = document.querySelector('#opciones');
+
+  toggle.addEventListener('click', () => {
+    opciones.classList.toggle('active');
+  });
+</script>
+</body>
+</html>
